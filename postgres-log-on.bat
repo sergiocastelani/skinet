@@ -1,0 +1,1 @@
+docker exec -it postgres18 psql -U postgres -c "ALTER SYSTEM SET log_statement = 'all';" -c "SELECT pg_reload_conf();"
